@@ -1,0 +1,7 @@
+/app
+/main
+*.exe
+*.test
+*.out
+.DS_Store
+.env
